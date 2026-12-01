@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb"><meta name="description" content="REVIEW X — intelligent code review and complexity optimization.">
+  <title>REVIEW X — Code intelligence</title>
+  <script>try{var t=localStorage.getItem("reviewx-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="light"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="REVIEW X home"><span class="brand-mark">R<span>.</span></span><span class="brand-name">REVIEW <b>X</b><small>CODE INTELLIGENCE</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-route="home"><span class="nav-icon">◫</span>Overview</a>
+        <a href="#review" class="nav-link" data-route="review"><span class="nav-icon">⌘</span>Code review</a>
+        <a href="#optimize" class="nav-link" data-route="optimize"><span class="nav-icon">✳</span>Optimizer</a>
+        <a href="#history" class="nav-link" data-route="history"><span class="nav-icon">◷</span>History</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="upgrade-orb">✳</div><strong>Make code better.</strong><p>Review with context. Refactor with confidence.</p><a href="#review">Start a review <span>↗</span></a></div>
+        <a href="#contact" class="nav-link contact-link" data-route="contact"><span class="nav-icon">✉</span>Contact us</a>
+        <div class="profile-row" id="profileRow" role="button" tabindex="0" aria-label="Account"><div class="avatar" id="sideAvatar">G</div><div><strong id="sideName">Guest</strong><small id="sideSub">Sign in to save history</small></div></div>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-button menu-toggle" aria-label="Open navigation"></button>
+        <div class="breadcrumbs"><span>Workspace</span><i>/</i><strong id="crumbTitle">Overview</strong></div>
+        <div class="topbar-actions"><div class="api-state"><span class="status-dot" id="statusDot"></span><span id="statusText">Checking API…</span></div><button class="theme-toggle" id="themeToggle" aria-label="Switch light or dark theme"></button><button class="top-avatar" id="topAvatar" aria-label="Account menu">G</button><div class="menu-pop" id="menuPop"></div></div>
+      </header>
+      <div id="pageContent" class="page-content" aria-live="polite"></div>
+      <footer class="footer"><span>© 2026 REVIEW X</span><span>Built for clearer code <b>✳</b></span><div><a href="#contact">Support</a><a href="#contact">Privacy</a></div></footer>
+    </main>
+  </div>
+  <div class="modal" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><div class="modal-card"><h2 id="loginTitle">Welcome to REVIEW X</h2><p>Enter your email to continue. New email? We create your account automatically and save your review history under it.</p><input class="form-control" id="loginEmail" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com"><div class="err" id="loginErr"></div><button class="primary-btn" id="loginBtn">Continue</button><button class="skip" id="loginSkip">Continue as guest (history won’t be saved)</button></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
